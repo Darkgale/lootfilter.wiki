@@ -1,0 +1,1 @@
+My eltiest loot filter for the hardcore player base who take the game wayy too serious.
